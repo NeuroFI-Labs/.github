@@ -11,7 +11,7 @@ Our mission is to empower users with intelligent insights while keeping them in 
 ### Get Started
 
 - [Explore our repositories](https://github.com/orgs/NeuroFI-Labs/repositories)
-- [Read the documentation](https://docs.neurofi.io)
+- [Read the whitepaper](https://neurofi.io/whitepaper)
 - [Join our community](https://t.me/neurofi_io)
 
 ### Connect With Us
